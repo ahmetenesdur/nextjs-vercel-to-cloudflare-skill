@@ -42,7 +42,7 @@ Highlights:
 **Claude Code:** copy the skill folder into your skills directory:
 
 ```bash
-git clone https://github.com/Fibrous-Finance/nextjs-vercel-to-cloudflare-skill
+git clone https://github.com/ahmetenesdur/nextjs-vercel-to-cloudflare-skill
 cp -r nextjs-vercel-to-cloudflare-skill/migrating-nextjs-vercel-to-cloudflare ~/.claude/skills/
 ```
 
