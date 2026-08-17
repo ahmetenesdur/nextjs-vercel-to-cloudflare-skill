@@ -39,7 +39,14 @@ Highlights:
 
 ## Install
 
-**Claude Code:** copy the skill folder into your skills directory:
+The easy way — the [skills CLI](https://www.skills.sh) works with Claude Code,
+Codex, Cursor, Copilot and more, straight from this repo:
+
+```bash
+npx skills add ahmetenesdur/nextjs-vercel-to-cloudflare-skill
+```
+
+Or manually, for Claude Code:
 
 ```bash
 git clone https://github.com/ahmetenesdur/nextjs-vercel-to-cloudflare-skill
@@ -64,7 +71,7 @@ humans as much as for agents.
   these scenarios partially wrong or expensively right; agents with the skill
   were re-tested on the same scenarios before publishing.
 
-## Türkçe özet
+## Türkçe özet · Turkish summary
 
 Bu depo, Fibrous Finance'in iki gerçek production migrasyonundan (pazarlama
 sitesi + canlı DEX arayüzü) damıtılmış bir Agent Skill içerir: Next.js
